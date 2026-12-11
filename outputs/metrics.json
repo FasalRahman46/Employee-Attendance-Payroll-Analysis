@@ -1,0 +1,12 @@
+{
+  "employees": 60,
+  "scheduled_days": 15660,
+  "present_days": 14209,
+  "absent_days": 663,
+  "paid_leave_days": 788,
+  "attendance_pct": 90.73,
+  "absence_pct": 4.23,
+  "overtime_hours": 14237,
+  "gross_pay": 6437277.61,
+  "overtime_pay": 834205.59
+}
